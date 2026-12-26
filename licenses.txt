@@ -7,4 +7,4 @@
 程式庫
 - Preact  MIT License  Copyright (c) 2015-present Jason Miller
 
-插圖以即夢 Seedream 生成，配樂與念佛聲以 ElevenLabs 生成，念佛聲再經程式調成唱腔；音效由程式即時合成。
+插圖以即夢 Seedream 生成，配樂與念佛聲以 ElevenLabs 生成；音效由程式即時合成。
