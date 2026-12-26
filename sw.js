@@ -1,5 +1,5 @@
 // 離線可玩：頁面走網路優先，其餘走快取優先。版本號在建置時蓋上。
-const V = 'yinian-667bf08c37', SHELL = ['./', './icon.svg', './manifest.webmanifest', './assets/index-BRfdqHpo.js', './assets/index-BfofaVOe.css', './assets/song-zj9p2IsI.woff2', './assets/wenkai-CYuXNPVO.woff2'];
+const V = 'yinian-0c7a3038b9', SHELL = ['./', './icon.svg', './manifest.webmanifest', './assets/index-BzNzuHIF.css', './assets/index-D7DwSH4I.js', './assets/song-Xyx3P4um.woff2', './assets/wenkai-Nyf7OMId.woff2'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('yinian-') && x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
