@@ -1,0 +1,10 @@
+《一念》使用的第三方素材
+
+字體（均為 SIL Open Font License 1.1，https://openfontlicense.org ，已裁切字符）
+- LXGW WenKai TC  Copyright 2024 The LXGW WenKai Project Authors (https://github.com/lxgw/LxgwWenkaiTC)
+- Noto Serif TC  (c) 2017-2024 Adobe (http://www.adobe.com/). Noto is a trademark of Google Inc.
+
+程式庫
+- Preact  MIT License  Copyright (c) 2015-present Jason Miller
+
+插圖以即夢 Seedream 生成，配樂以 ElevenLabs 生成；音效與念佛聲由程式即時合成。
